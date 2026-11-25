@@ -243,6 +243,15 @@
 2. **Monitorar perfusão por 48 horas:** Mesmo com pulso presente inicialmente, uma lesão da camada íntima da artéria pode formar trombo horas depois, por isso ==avalia-se o Índice Tornozelo-Braquial (ITB)==
 ---
 - **ITB < 0,9**: *Indicado Exame de Imagem Vascular*.
+
+| **Cálculo do ITB**                                                                                                                                                                                                                                                                                                   |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Pasted image 20261121113658.png]]                                                                                                                                                                                                                                                                                 |
+| ![[Pasted image 20261121113735.png]]                                                                                                                                                                                                                                                                                 |
+| 1. *Preparo e Repouso*: O paciente em ==decúbito dorsal== por cerca de ==5 a 10 minutos== antes das medidas                                                                                                                                                                                                          |
+| 2. *Pressões Braquiais*: Meça a ==PAS na Artéria Braquial de ambos os braços==. Para o denominador da fórmula, ==use o maior valor== entre o braço direito e o esquerdo                                                                                                                                              |
+| 3. *Pressões nos Tornozelos*: Posicione o manguito logo acima dos maléolos e meça a ==PAS nas Artérias Pediosa (dorsal do pé) e Tibial Posterior== de cada tornozelo usando Doppler vascular. Para o numerador de cada perna, use o ==maior valor obtido entre essas duas artérias naquele tornozelo== (não a média) |
+
 - **Circulação Anormal Pós-Redução:**: *Indica Cirurgia Vascular Imediata* 
 - **Regra de Ouro (Janela de 8 horas)**: *A revascularização precisa ocorrer em até 8 horas após a lesão*; após esse prazo, a taxa de amputação sobe para mais de 80%
 - **Falta de Pulso**: *É inaceitável atribuir a falta de pulso a "Espasmo Arterial"* e apenas observar; toda alteração deve ser avaliada imediatamente por um Cirurgião Vascular.

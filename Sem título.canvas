@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"6bab010e82ca8f19","type":"text","text":"Como Deduzir o Tipo de Câncer","x":-160,"y":-420,"width":250,"height":60},
+		{"id":"ce51fad67f6a775f","type":"text","text":"Precisa Evitar Difusão de Secreções","x":-1100,"y":250,"width":250,"height":60},
+		{"id":"a29c7904c59be298","type":"text","text":"Precisa Permitir Difusão de Secreções","x":-780,"y":250,"width":250,"height":60},
+		{"id":"fd07f78f91fc37a5","type":"text","text":"Estratificado (≥ 1 Camada)","x":-1100,"y":350,"width":250,"height":60},
+		{"id":"9ad1d196c8b99fc6","type":"text","text":"Simples (1 camada)","x":-780,"y":350,"width":250,"height":60},
+		{"id":"89be1fa69ffc2549","type":"text","text":"Epitélio Escamoso Estratificado","x":-1100,"y":450,"width":250,"height":60},
+		{"id":"7eb514517e456170","type":"text","text":"Epitélio Escamoso Simples","x":-781,"y":450,"width":250,"height":60},
+		{"id":"f667de157ead42c6","type":"text","text":"Carcinoma Escamoso","x":-940,"y":580,"width":250,"height":60},
+		{"id":"a4f70e4efb24f28a","type":"text","text":"Pavimentoso / Escamoso","x":-940,"y":110,"width":250,"height":60},
+		{"id":"f8aa8e71f0050345","type":"text","text":"Pricipal Função é Revestir","x":-940,"y":0,"width":250,"height":50},
+		{"id":"67ae26f98718f2fa","type":"text","text":"Embriologia: Ectodérma\nNomenclatura: Carcinoma","x":-940,"y":-100,"width":250,"height":60},
+		{"id":"05c5760fb4f3c5a0","type":"text","text":"Célula Neoplasica Original Epitelial (Maioria das Neoplasias)","x":-940,"y":-220,"width":250,"height":80},
+		{"id":"cc8f0d988abfe929","x":-1350,"y":-5,"width":250,"height":60,"type":"text","text":"Precisa Produzir o Próprio Muco"}
+	],
+	"edges":[
+		{"id":"5fe527a89bcaf6e4","fromNode":"05c5760fb4f3c5a0","fromSide":"bottom","toNode":"67ae26f98718f2fa","toSide":"top"},
+		{"id":"6805d756308acd12","fromNode":"67ae26f98718f2fa","fromSide":"bottom","toNode":"f8aa8e71f0050345","toSide":"top"},
+		{"id":"1fcdce9a4988c232","fromNode":"f8aa8e71f0050345","fromSide":"bottom","toNode":"a4f70e4efb24f28a","toSide":"top","label":"Sim"},
+		{"id":"d5037a086071746d","fromNode":"a4f70e4efb24f28a","fromSide":"bottom","toNode":"ce51fad67f6a775f","toSide":"top"},
+		{"id":"2994d177808a4c59","fromNode":"a4f70e4efb24f28a","fromSide":"bottom","toNode":"a29c7904c59be298","toSide":"top"},
+		{"id":"3c5a40c3aebcbf3f","fromNode":"ce51fad67f6a775f","fromSide":"bottom","toNode":"fd07f78f91fc37a5","toSide":"top"},
+		{"id":"368cf70af9bc46f1","fromNode":"a29c7904c59be298","fromSide":"bottom","toNode":"9ad1d196c8b99fc6","toSide":"top"},
+		{"id":"bd5d5d40b1c738bb","fromNode":"fd07f78f91fc37a5","fromSide":"bottom","toNode":"89be1fa69ffc2549","toSide":"top"},
+		{"id":"5b1729656f7cd509","fromNode":"9ad1d196c8b99fc6","fromSide":"bottom","toNode":"7eb514517e456170","toSide":"top"},
+		{"id":"812a9c43ff181588","fromNode":"6bab010e82ca8f19","fromSide":"bottom","toNode":"05c5760fb4f3c5a0","toSide":"top"},
+		{"id":"b00439aa3db3ab3c","fromNode":"89be1fa69ffc2549","fromSide":"bottom","toNode":"f667de157ead42c6","toSide":"top"},
+		{"id":"6e01dda5f41631ce","fromNode":"7eb514517e456170","fromSide":"bottom","toNode":"f667de157ead42c6","toSide":"top"},
+		{"id":"9c56b131c4363b7c","fromNode":"f8aa8e71f0050345","fromSide":"left","toNode":"cc8f0d988abfe929","toSide":"right"}
+	]
+}
