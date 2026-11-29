@@ -130,9 +130,9 @@
 | ![[Pasted image 20261125123451.png]]                                                   |
 | ![[Pasted image 20261125123510.png]]                                                   |
 
-| **Tratamento do Câncer de Colo de Útero** (SBOC 2025) |     |
-| ----------------------------------------------------- | --- |
-| ![[Pasted image 20261125123650.png]]                  |     |
+| **Tratamento do Câncer de Colo de Útero** (SBOC 2025) |
+| ----------------------------------------------------- |
+| ![[Pasted image 20261125123650.png]]                  |
 
 - **Definições**
 	- *Neoplasia*: Processo Histológico em que Células Morfologicamente ou Funcionalmente Atípicas (Displásicas) passam a se replicar muito rápida e intensamente

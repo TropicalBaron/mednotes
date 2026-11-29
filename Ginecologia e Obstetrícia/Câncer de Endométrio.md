@@ -1,7 +1,3 @@
-# Patologia do Endométrio
-
-## Hiperplasia de Endométrio
-
 # Câncer de Endométrio
 > Trata-se do 6º câncer mais comum em mulheres
 
@@ -54,7 +50,21 @@
 ### Síndrome de Cowden
 > A **Síndrome de Cowden** é uma doença genética hereditária autossômica dominante causada por mutações germinativas com perda de função no gene supressor tumoral **_PTEN_**, cuja proteína atua fisiologicamente como um freio da via de sinalização celular **PI3K/AKT/mTOR** ao desfosforilar o $\text{PIP}_3$ em $\text{PIP}_2$. Na ausência funcional do PTEN, essa via permanece constitutivamente ativada, promovendo proliferação celular descontrolada, inibição da apoptose e crescimento tecidual anormal — o que se manifesta clinicamente por **macrocefalia**, múltiplos **hamartomas mucocutâneos** (como triquilemomas faciais, papilomas orais e queratoses acrais) e risco elevado de neoplasias de mama, tireoide (especialmente carcinoma folicular) e **endométrio** (com risco cumulativo ao longo da vida em torno de 13% a 30%). No tecido endometrial, a perda germinativa do _PTEN_ reproduz de forma hereditária o mesmo mecanismo molecular mais precoce e frequente da carcinogênese endometrial esporádica (Tipo I), acelerando a progressão de hiperplasia endometrial atípica para **adenocarcinoma endometrioide**
 
-## Patologia dos Adenocarcinomas Invasivos Endometriais
+
+## Histofisiologia Endometrial
+
+- **Histologia do Endométrio**: O Epitélio Endometrial Varia de Cúbico à Colunar Simples Glandular
+	- *Cúbico à Colunar*: Varia conforme a fase do ciclo menstrual
+	- *Simples*: Camada única de Células Epitéliais que revestem glândulas produtoras de Leite Uterino
+	- *Glândulas Endometriais*: Ficam mais superficialmente no Epitélio, são contornadas por uma túnica de Epitélio de Cúbico à Colunar e mais externamente pela Membrana Basal, que delimita o início do estroma rico em capilares sanguíneos e linfáticos.
+	- *Leite Uterino*: Solução produzida e estocada nas Glândulas Endometriais para servir como fonte energética inicial para o Embrião. Essa solução tem características intermediárias entre uma solução Serosa (aquosa + proteínas) e Mucosa (Gelatinosa por ser rica em mucinas).  
+
+| **Histofisiologia Endometrial**      |
+| ------------------------------------ |
+| ![[Pasted image 20261128161450.png]] |
+
+---
+## Adenocarcinomas Endometriais
 
 - **Definições**:
 	- *Adenocarcinomas*: Os cânceres de Endométrio são de Epitélio Glandular Endometrial
@@ -62,38 +72,76 @@
 		- *Hiperplasia Benigna*: O patologista encontra numero aumentado de células Epiteliais mas sem alterações ou atipias morfológicas celulares ou na arquitetura glandular endometrial capazes de classificar com exatidão um processo Neoplásico / Displásico
 		- *Neoplasia Intraepitelial Endometrial (NIE)*: O patologista percebe aumento no número de células epiteliais glandulares e mudanças (atipias) morfológicas celulares ou na arquitetura glandular endometrial compatíveis com um processo Neoplásico Intraepitelial ainda restrito pela Membrana Basal. Nesse momento, ainda se tem grandes chances de evitar uma disseminação metastática por Histerectomia
 	- *Adenocarcinoma Endometrial Invasivo*: Câncer de Endométrio propriamente dito, que já atravessou a Membrana Basal e possui alto risco metastático
----
 
-### Histofisiologia Endometrial
+| **Comparação Histológica Entre os Adenocarcinomas Endometriais** |
+| ---------------------------------------------------------------- |
+| ![[Pasted image 20261128155051.png]]                             |
+| ![[Pasted image 20261128155446.png]]                             |
+| ![[Pasted image 20261128160210.png]]                             |
 
-- **Histologia do Endométrio**: O Endométrio possui células que mudam de forma conforme as fases do ciclo menstrual: Profilerativa e Secretora. Assim, essas células variam de Epitélio Cúbico simples à Epitélio Colunar Simples
-- **Células Ciliadas e Não Ciliadas Secretoras Serosas**: As células Epiteliais Endometriais podem ser Ciliadas ou Não ciliadas a depender de sua função principal
-	- *Células Não Ciliadas Secretoras de Leite Endometrial*
-		- *Prevalência*: Constituem a maior parte das células endometriais
-		- *Localização*: Criptas Glandulares Endometriais
-		- *Especialização*: Especializam-se em produzir o “Leite Endometrial” solução serosa rica em glicoproteínas que serve para nutrir inicialmente o embrião recém-implantado
-	- *Células Ciliadas*:
-		- *Prevalência*: Menos preponderantes
-		- *Localização*: Superfície Endometrial
-		- *Especialização*: Possuem cílios para melhor posicionar o embrião e direcionar a secreção serosa glicoproteica em direção ao canal vaginal
-- **Glândulas Endometriais**: Revestidas por Células Epiteliais que vão de Cúbicas à Colunares Não Ciliadas Secretoras de Solução Serosa Glicoproteica nutritiva. formam bolsões se secreção serosa que aumentam e diminuem dependendo da fase do ciclo menstrual
+### Adenocarcinoma Endometrial Endometrioide (Tipo 1 - Endometrioide)
 
-### Adenocarcinoma Endometrial Invasivo
+- **Etimologia**: O quê mais se assemelha ao endométrio fisiológico
+- **Prognóstico**: Melhor (especialmente nos tumores bem diferenciados e diagnosticados em estágio inicial)
+- **Prevalência**: Mais comum (80% dos casos), predominantemente em mulheres na perimenopausa ou pós-menopausa recente
+- **Hiperestrogenismo**: Altamente associado (exposição estrogênica sem oposição adequada de progesterona, como em obesidade, anovulação crônica, SOP ou terapia hormonal isolada)
+- **Achados Histopatológicos**:
+    - _Hiperplasia de Células Cúbicas a Colunares_: Proliferação desordenada e estratificada do epitélio glandular, mimetizando um endométrio em fase proliferativa contínua, porém com graus variáveis de atipia nuclear e perda de polaridade.
+    - _Glândulas Endometriais Maiores e Irregulares_: Dilatação e ramificação complexa das glândulas devido à proliferação epitelial e ao acúmulo de restos celulares necróticos na luz (no lugar onde deveria ocorrer a secreção nutritiva fisiológica, o "leite uterino").
+    - _Padrão Back-to-Back_: Aglomeração intensa das glândulas neoplásicas "costas com costas", com redução acentuada ou desaparecimento completo do estroma interglandular que normalmente as separa.
+    - _Semelhança Arquitetural Residual_: Apesar da desorganização e da invasão do estroma/miométrio, o tecido preserva a formação de glândulas tubulares reconhecíveis, mantendo identidade morfológica próxima ao endométrio fisiológico (especialmente nos graus G1 e G2).
+- **Genética**:
+    - _Mutação em PTEN_: Alteração mais precoce e frequente, presente também na hiperplasia endometrial atípica (lesão precursora).
+    - _Instabilidade de Microssatélites (MSI / MMRd)_: Deficiência nas proteínas de reparo de incompatibilidade do DNA, presente em casos esporádicos e na Síndrome de Lynch.
+    - _Outras Mutações Frequentes_: Alterações ativadoras ou regulatórias em PIK3CA, KRAS e CTNNB1 (beta-catenina).
+    - _TP53 Selvagem (Wild-Type)_: Mantém a função normal de p53 na grande maioria dos casos (principalmente G1 e G2), diferenciando-se molecularmente do Carcinoma Seroso (Tipo II).
 
-- **Tipo I**: ==Adenocarcinoma Endometrial Endometroide==
-	- *Prevalência*: Vasta Maioria dos casos 80%
-	- *Hiperplasia Endometrial Prévia*: ==Fortemente associada ao Hiperestrogenismo Crônico==
-	- *Tipo Celular*: Células Epiteliais Colunares Não Ciliadas Secretoras de “Leite Endometrial”
-	- *Achados Histopatológicos*: Adenocarcinoma que menos altera o endométrio
-		- Aumento do Volume Glandular (Formação de Cistos)
-		- Redução do Espaço Inter-Glandular
-		- Aumento do número de Células Colunares e do Número de Glândulas Endometriais
-	- *Prognóstico*: Melhor que os que os Adenocarcinomas Não Endometrioides
-	- *Grau de Diferenciação (Semelhança com o Endométrio Fisiológico) Histológica* (FIGO): De G1 a G2 Alta à Moderada Diferenciação (Adenocarcinoma Endometrial mais típico e que menos altera o endométrio)
-	- *Mutações Genéticas Associadas*: PTEN, KRAS e MSI e Síndrome de Lynch
-- 
+### Adenocarcinoma Endometrial Seroso (Tipo 2 - Seroso)
 
-## Diagnóstico
+| **Origem Histórica do Adenocarcinoma Endometrial Papilar Seroso** |
+| ----------------------------------------------------------------- |
+| ![[Pasted image 20261128151709.png\|882]]                         |
+| ![[Pasted image 20261128151950.png\|882]]<br>                     |
+
+- **Etimologia**: Termo importado dos tumores epiteliais do ovário e da tuba uterina (de linhagem mülleriana/celômica comum), onde cistos macroscópicos exibiam líquido claro semelhante ao soro; no endométrio, designa a mimetização dessa arquitetura papilar e atipia de alto grau, sem produção ativa de secreção serosa fisiológica.
+- **Prognóstico**: Pior (alto grau por definição, comportamento agressivo e alta propensão à invasão miometrial, linfovascular e disseminação peritoneal precoces, mesmo a partir de lesões pequenas).
+- **Prevalência**: Menos comum (~10% dos carcinomas endometriais, mas responsável por grande parcela das mortes pela doença), ocorrendo tipicamente em mulheres mais idosas na pós-menopausa tardia.
+- **Hiperestrogenismo**: Não associado (surge independentemente do estímulo estrogênico, frequentemente em um endométrio de fundo atrófico a partir da lesão precursora denominada Carcinoma Intraepitelial Endometrial Seroso — SEIC).
+- **Achados Histopatológicos**:
+    - _Arquitetura Papilar Complexa_: Formação de papilas ramificadas com eixos fibrovasculares centrais revestidas por células cuboidais a colunares baixas, podendo também assumir padrões glandulares irregulares ou sólidos.
+    - _Atipia Nuclear e Pleomorfismo Acentuados_: Núcleos grandes, hipercromáticos, irregulares, com nucléolos proeminentes e perda acentuada da polaridade celular, contrastando com a arquitetura glandular organizada do Tipo I.
+    - _Empilhamento e Destacamento Celular_: Estratificação desordenada do epitélio neoplásico com células que se desprendem livremente para os espaços luminais, acompanhadas de numerosas figuras de mitose atípicas.
+    - _Ausência de Secreção Ativa e Corpos de Psamoma_: Citoplasma geralmente escasso e eosinofílico (sem vacúolos secretores), com espaços luminais contendo apenas fluido proteináceo, debris necróticos e eventuais microcalcificações concêntricas (corpos de psamoma).
+- **Genética**:
+    - _Mutação em TP53_: Alteração genética marcadora presente na quase totalidade dos casos (incluindo o precursor SEIC), detectada na imuno-histoquímica pelo padrão p53 aberrante (superexpressão nuclear difusa forte ou ausência completa/padrão _null_).
+    - _Instabilidade Cromossômica e Aneuploidia_: Elevado número de alterações no número de cópias somáticas (perfil _copy-number high_ na classificação molecular do TCGA).
+    - _Outras Alterações Moleculares_: Amplificação de _ERBB2_ (HER2) em cerca de 25–30% dos casos (com relevância terapêutica para terapia-alvo) e mutações em _PPP2R1A_, _FBXW7_ e _PIK3CA_.
+    - _Preservação de PTEN e MMR_: Geralmente não apresenta mutações precoces em _PTEN_ nem deficiência de reparo de incompatibilidade (_MMRd_), diferenciando-se da via clássica do Carcinoma Endometrioide.
+
+
+### Adenocarcinomas Endometrial de Células Claras (Tipo 2 - Células Claras)
+
+| **Origem Histórica do Adenocarcinoma Endometrial de Células Claras** |
+| -------------------------------------------------------------------- |
+| ![[Pasted image 20261128152425.png\|882]]                            |
+| ![[Pasted image 20261128153109.png]]<br>                             |
+
+- **Etimologia**: Derivado do aspecto claro ou "vazio" do citoplasma das células tumorais na histologia habitual, inicialmente interpretado na patologia clássica como acúmulo de fluido ("hídrico" ou "seroso") ou degeneração celular, mas hoje reconhecido como consequência do acúmulo de glicogênio intracelular dissolvido no preparo histológico.
+- **Prognóstico**: Pior (tumor de alto grau por definição, com comportamento clínico agressivo e maior propensão a invasão miometrial, disseminação extrauterina e recorrência em comparação ao carcinoma endometrioide de baixo grau).
+- **Prevalência**: Raro/menos comum (cerca de 1% a 6% dos carcinomas endometriais), ocorrendo tipicamente em mulheres mais idosas na pós-menopausa.
+- **Hiperestrogenismo**: Não associado (surge de forma independente do estímulo estrogênico excessivo, frequentemente em endométrio atrófico ou de fundo benigno/cístico).
+- **Achados Histopatológicos**:
+    - _Padrão Tubulocístico_: Túbulos dilatados e espaços císticos revestidos por epitélio frequentemente delgado, intercalado com células claras e células em _hobnail_.
+    - _Padrão Sólido_: Lençóis ou ninhos compactos de células poligonais amplas com bordas celulares bem delimitadas, citoplasma opticamente claro e núcleos atípicos.
+    - _Padrão Papilar e Misto_: Projeções papilares com eixos fibrovasculares (por vezes hialinizados) ou glândulas irregulares que podem coexistir com os padrões tubulocístico e sólido no mesmo tumor, exigindo diferenciação cuidadosa do carcinoma seroso.
+    - _Células em "Prego de Sapateiro" (Hobnail Cells) e Citoplasma Claro_: Células com citoplasma escasso e núcleo atípico que faz saliência para a luz, associadas a células de citoplasma claro (PAS positivo, sensível à digestão por diastase) e membranas celulares nítidas.
+- **Genética**:
+    - _Reprogramação Metabólica e Acúmulo de Glicogênio_: Associa-se a alterações metabólicas com alta glicólise/armazenamento de glicogênio e instabilidade cromossômica, constituindo uma entidade biológica distinta do carcinoma seroso e do endometrioide clássico.
+    - _Alterações em Genes Driver_: Mutações descritas em genes como _ARID1A_, _PIK3CA_ e _PTEN_ em subconjuntos de casos, além de alterações em vias de sinalização celular.
+    - _Imunofenótipo Característico_: Costuma apresentar positividade para _HNF-1β_ e _Napsina A_, com expressão negativa ou focal/fraca de receptores hormonais (RE/RP), auxiliando no diagnóstico diferencial histopatológico.
+    - _Padrão de p53 Variável_: Ao contrário do carcinoma seroso (que tem mutação em _TP53_ como eixo definidor quase universal), o carcinoma de células claras frequentemente exibe expressão de p53 do tipo selvagem (_wild-type_), podendo apresentar padrão anormal apenas em minoria dos casos.
+
+## Diagnóstico e Conduta
 
 1. **USG TV**: Para avaliar espessura endometrial, se a espessura endometrial estiver aumentada, indicar Biópsia por Histeroscopia
 
@@ -104,10 +152,13 @@
 
 2. **Exame Histopatológico** (*Biópsia por Histeroscopia*)
 	- *Hiperplasia Benigna*: Dar Progestagênio + Reavaliar em 3 a 6 meses
-	- *Hiperplasia com Atipia ou Neoplasia Intraepitelial Endometrial (NIE)*
+	- *Hiperplasia com Atipia, Neoplasia Intraepitelial Endometrial (NIE), ou Adenocarcinoma Invasivo*
 		- *Sem Desejo Reprodutivo*: Histerectomia Total (Melhor conduta)
 		- *Com Desejo Reprodutivo*: Dar Progestagênio + Controle a cada 3 meses
 
-> [!alert] Classificação Histológica do Câncer de Endométrio
-> - **Tipo 1** (*Adenocarcinoma Endometróide*): 80% dos casos, é o tipo clássico relacionado a Hiperplasia Endometrial por Hiperestrogenismo Crônico. Possuem melhor prognóstico e podem estar associados à mutações nas fazes G1 e G2 do ciclo de vida celular. As principais Mutações capazes de gerá-lo são nos genes: PTEN, KRAS e MSI
-> - **Tipo 2** (*Carcinoma Escamoso ou Seroso* e *Carcinoma de Células Claras**)
+3. **Estadiamento FIGO de Carcinomas Mullerianos**: Ajuda no Planejamento Cirúrgico
+
+| **Estadiamento FIGO dos Carcinomas Endometriais** |
+| ------------------------------------------------- |
+| ![[Pasted image 20261128163339.png]]              |
+
