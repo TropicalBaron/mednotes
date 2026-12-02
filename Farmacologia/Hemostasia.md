@@ -19,22 +19,29 @@ Após uma lesão no vaso, dois processos ocorrem simultaneamente:
 	2. Ativação Plaquetária
 	3. Recrutamento de mais plaquetas (Plaquetas ativadas, liberam tromboxano, que ativam outras plaquetas e as recrutam)
 	4. Agregação Plaquetária
-### 2. Adesão Plaquetária à Superfície Sub-Endotelial
-1. *Plaquetas Inativadas* tem uma morfologia arredondada e não se ligam ao endotélio vascular pois este apresenta *Prostaciclinas*
-2. No entanto, quando a lesão vascular remove parte do endotélio e permite o contato das plaquetas com o Subendotélio, formado por fibras colágenas, inicia-se o processo de adesão plaquetária à superfície sub-endotélial
-3. Nesse processo, as *plaquetas ficam ativadas* e mudam de morfologia para uma mais achatada, para poder se aderir a superfície sub-endotelial rica em fibras colágenas
-4. Para realizar essa tarefa, a plaqueta possui duas estruturas glico-proteicas (pézinhos): O receptor GPVI e o Receptor GPIb, sendo esse último dependente do Fator de Von Wilebrand para poder se fixar sobre à fibra colágena
-5. Para uma boa aderência, é importante que tanto GPVI e GPIb consigam se fixar, assim pacientes com deficiência de Fator de Von Wilebrand, terão dificuldade nesse processo.
+### 2. Hemostasia e Prostaciclinas Vs Fíbras Colágenas
+1. *Plaquetas Inativadas* tem uma morfologia arredondada e não se ativam no endotélio vascular pois este apresenta *Prostaciclinas*, em especial PGI2
+2. As *Prostaciclinas*, não deixam a plaqueta se ativarem pois atuam de duas formas
+	- *Via Contato com a Plaqueta*: PGI2 se liga à um Receptor de Proteína G da plaqueta que aumenta a síntese de AMPc, que por sua vez, impede a *Degranulação Plaquetária*
+	- *Via Antagonismo com GPIIIa*: PGI2 também se liga à GPIIIa, impedindo a agregação plaquetária
+3. No entanto, quando a lesão vascular remove parte do endotélio e permite o contato das plaquetas com o Subendotélio, formado por *Fibras Colágenas*, inicia-se o processo de ativação plaquetária
+### 3. Adesão Plaquetária ao Subendotélio e Fator de Von Willebrand
+1. A Plaqueta possui duas estruturas glico-proteicas (pézinhos): O *Receptor GPVI* e o *Receptor GPIb*, sendo esse último dependente do *Fator de Von Wilebrand* para poder se fixar sobre à fibra colágena
+2. Para uma boa aderência, é importante que tanto GPVI e GPIb consigam se fixar, assim pacientes com deficiência de Fator de Von Wilebrand, terão dificuldade nesse processo
 
 | **Ilustração do Processo de Adesão Plaquetária** |
 | ------------------------------------------------ |
 | ![[Pasted image 20261103152232.png\|291]]        |
 | ![[Pasted image 20261103152322.png\|292]]        |
 
-### 3. Recrutamento de Novas Plaquetas
-1. Concomitante ao processo de Adesão Plaquetária, as Plaquetas Ativadas liberam mediadores químicos que recrutam outras plaquetas
-2. O principal mediador químico agregante liberado pelas Plaquetas Ativadas é o *Tromboxano A2*, mas outros exemplos são ADP, Serotonina e PAF
-3. Esses mediadores induzem a ativação e com isso a mudança morfológica, de arredondada passa a ser mais achatada
+### 4. Ativação Plaquetária
+1. Após essa adesão, sinais bioquímicos internos fazem com que a plaqueta se ative e mude sua morfologia para uma mais achatada
+2. Em seguida a plaqueta começa a acumular Cálcio e se prepara para o processo de *Degranulação*
+### 5. Degranulação Plaquetária e Recrutamento de Novas Plaquetas
+1. A plaqueta libera substâncias que já estavam guardadas: ADP, Cálcio, Serotonina, Fibrinogênio, Tromboxano A2
+2. Essas substâncias são importantes pois fortalecem o tampão plaquetário, ativam a cascata da coagulação e estimulam a cicatrização e a inflamação local
+3. Concomitante ao processo de Adesão Plaquetária, as Plaquetas Ativadas liberam mediadores químicos que recrutam outras plaquetas
+4. O principal mediador químico agregante liberado pelas Plaquetas Ativadas é o *Tromboxano A2*, mas outros exemplos são ADP, Serotonina e PAF
 
 > [!important] Bioquímica da Síntese de Tromboxano A2
 > 1. Adesao Plaquetária 
@@ -45,7 +52,7 @@ Após uma lesão no vaso, dois processos ocorrem simultaneamente:
 > 6. O quê leva à sintese de *Tromboxano A2* (mediada pela *Tromboxano Sintase*) e sua liberação no meio extracelular
 > 7. É assim que uma plaqueta atrai outras para formar o tampão plaquetário
 
-### 4. Agregação Plaquetária e Formação do Tampão Plaquetário
+### 6. Agregação Plaquetária e Formação do Tampão Plaquetário
 Após o processo de recrutar novas plaquetas, cabe entender como elas respondem a esse estímulo e se unem umas as outras
 
 | **Proceso de Agregação Plaquetária**                                                                                                                                                                                                                             |
@@ -60,7 +67,7 @@ Após o processo de recrutar novas plaquetas, cabe entender como elas respondem 
 | ![[Pasted image 20261103161838.png\|363]]                                                                                                                                                                                                                        |
 ## Hemostasia Secundária
 > [!INFO] Aspectos Gerais
-> Trata-se de uma *sequência de reações enzimáticas* que tem por objetivo formar um *coágulo estável* (*Plaquetas Ativadas* + *Fibrina*). Ademais *pode ser dividida em duas vias*, uma Extrínseca e outra Intrínseca, dentro dessas duas existe uma *sequência de reações químicas comuns à ambas*, chamada de *Via Comum*. A *Via Intrínseca* recebe esse nome porque seus *fatores de ativação estão presentes no próprio sangue*, enquanto a *Via Extrínseca* depende de um c*omponente externo ao sangue circulante*, o *Fator Tecidual (III)*, exposto após uma lesão vascular.
+> Trata-se de uma *sequência de reações enzimáticas* que tem por objetivo formar um *coágulo estável* (*Plaquetas Ativadas* + *Fibrina*). Ademais *pode ser dividida em duas vias*, uma Extrínseca e outra Intrínseca, dentro dessas duas existe uma *sequência de reações químicas comuns à ambas*, chamada de *Via Comum*. A *Via Intrínseca* recebe esse nome porque seus *fatores de ativação estão presentes no próprio sangue*, enquanto a *Via Extrínseca* depende de um *componente externo ao sangue circulante*, o *Fator Tecidual (III)*, exposto após uma lesão vascular.
 
 
 ### Via Extrínseca (Gatilho Não-Hemático (Fator Tecidual/FIII))
