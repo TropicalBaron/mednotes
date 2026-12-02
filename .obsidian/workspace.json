@@ -11,14 +11,15 @@
             "id": "0bea1b82e8240ead",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Ginecologia e Obstetrícia/Cistos Ovarianos Benígnos e Doenças Anexiais Benígnas.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Ortopedia/Guia de Incidências Radiográficas Básicas.md",
+                "bFile": "Ortopedia/Guia de Incidências Radiográficas Básicas.md",
+                "aRef": "HEAD",
+                "bRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Cistos Ovarianos Benígnos e Doenças Anexiais Benígnas"
+              "icon": "diff",
+              "title": "Diff: Guia de Incidências Radiográficas Básicas  (Index)"
             }
           }
         ]
@@ -219,6 +220,7 @@
   },
   "active": "0bea1b82e8240ead",
   "lastOpenFiles": [
+    "Ginecologia e Obstetrícia/Cistos Ovarianos Benígnos e Doenças Anexiais Benígnas.md",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202123410.png",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202122805.png",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202122753.png",
@@ -226,13 +228,11 @@
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202114853.png",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202114610.png",
     "Ginecologia e Obstetrícia/Endometriose.md",
-    "Ginecologia e Obstetrícia/Cistos Ovarianos Benígnos e Doenças Anexiais Benígnas.md",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202113631.png",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202113532.png",
     "Sem título.canvas",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202101045.png",
     "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202100743.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202100720.png",
     "Farmacologia/Hemostasia.md",
     "Assuntos do 3º Ciclo.md",
     "Farmacologia/Anticoagulantes e Fibrinolíticos.md",

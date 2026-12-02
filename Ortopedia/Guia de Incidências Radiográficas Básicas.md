@@ -57,9 +57,9 @@
 
 | **Joelho** *AP*                           | **Joelho** *Perfil*                       | **Patela** *Axial*                        |
 | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- |
-| ![[Pasted image 20261107152923.png\|190]] | ![[Pasted image 20261107152945.png\|173]] | ![[Pasted image 20261107153213.png\|384]] |
 | **Fêmur** *AP*                            | **Fêmur** *Perfil*                        |                                           |
 | ![[Pasted image 20261107153106.png\|75]]  | ![[Pasted image 20261107153128.png\|77]]  |                                           |
+| ![[Pasted image 20261107152923.png\|190]] | ![[Pasted image 20261107152945.png\|173]] | ![[Pasted image 20261107153213.png\|384]] |
 
 ## Quadril e Pelve
 
