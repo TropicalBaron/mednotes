@@ -58,7 +58,20 @@
 		{"id":"821311eb9378e627","type":"text","text":"Ativador do Plasminogênio","x":1080,"y":2380,"width":300,"height":60,"color":"6"},
 		{"id":"8d7a6a2c4c6944b1","type":"text","text":"Bloqueia Via Extrínseca","x":1440,"y":2310,"width":250,"height":60},
 		{"id":"eb794e4ec3c9db12","type":"text","text":"Bloqueia Via Intrínseca","x":1440,"y":2450,"width":250,"height":60},
-		{"id":"8cdcbf00ae9a1116","type":"text","text":"Bloqueia Via Comum","x":1690,"y":2380,"width":250,"height":60}
+		{"id":"8cdcbf00ae9a1116","type":"text","text":"Bloqueia Via Comum","x":1690,"y":2380,"width":250,"height":60},
+		{"id":"df478af555df2b8b","type":"text","text":"Antagoniza GP-III-a","x":-1960,"y":500,"width":280,"height":60},
+		{"id":"e87ef1aed84123d7","type":"text","text":"Mecanismo 1: Impede pontes de Fibrina","x":-1960,"y":635,"width":280,"height":65},
+		{"id":"d868673d01ffbe6e","type":"text","text":"Antagonistas dos Receptores de ADP (R-P2Y) (Coplidogrel, Ticagrelor, Prasugrel, Ticoplidina)","x":-1560,"y":320,"width":320,"height":120,"color":"2"},
+		{"id":"94b1e39cbb2248da","type":"text","text":"PGi → ↓Fosfodiesterase","x":-2358,"y":755,"width":256,"height":60},
+		{"id":"f5c95fe4b1fe4416","type":"text","text":"↓ADP","x":-1445,"y":725,"width":90,"height":60},
+		{"id":"e4d277c35d851a6d","type":"text","text":" ↑AMPc → Impede Degranulação","x":-1970,"y":880,"width":290,"height":60},
+		{"id":"c7969eadeba8c52a","type":"text","text":"Impede Degranulação","x":-1965,"y":1000,"width":280,"height":50},
+		{"id":"07018e05d1f30224","type":"text","text":"Inibidor da Fosfodiesterase\n(Dipiridamol e Cilostozol)","x":-2390,"y":320,"width":320,"height":90,"color":"2"},
+		{"id":"93ab22b935677835","type":"text","text":"Inibidor da GIIb/GIIa\n(Tirofibana, Eptifibatida, Abciximabe)","x":-1985,"y":170,"width":320,"height":90,"color":"2"},
+		{"id":"3cf75aa524b66524","type":"text","text":"Antiplaquetários","x":-1950,"y":-100,"width":250,"height":60},
+		{"id":"4b9e4e6dff156aae","type":"text","text":" COX-1 → Prostaglandinas → Tromboxano A2","x":-2630,"y":100,"width":400,"height":60},
+		{"id":"c89e08c48c1f90c3","type":"text","text":"Mecanismo: Antiagregante Plaquetário","x":-2610,"y":0,"width":360,"height":60},
+		{"id":"391a5357680df0c7","type":"text","text":"Inibidor Irreversível da COX-1 (AAS)","x":-2555,"y":-100,"width":250,"height":60,"color":"2"}
 	],
 	"edges":[
 		{"id":"decd40a396f53afc","fromNode":"06464f0023ad45c2","fromSide":"bottom","toNode":"1dfcf1f2e988c5ac","toSide":"top"},
@@ -122,6 +135,21 @@
 		{"id":"e65308a7f6c32334","fromNode":"7ced1d567900b8b8","fromSide":"left","toNode":"ae60ad97d7fab103","toSide":"right"},
 		{"id":"52aaddc0e0641917","fromNode":"7ced1d567900b8b8","fromSide":"right","toNode":"b7b200dffa17a976","toSide":"left","color":"6"},
 		{"id":"203aacf387783372","fromNode":"821311eb9378e627","fromSide":"top","toNode":"565755791090e82d","toSide":"right","color":"6","label":"Via Plasmina"},
-		{"id":"29a10496aaeee43d","fromNode":"821311eb9378e627","fromSide":"right","toNode":"8cdcbf00ae9a1116","toSide":"left"}
+		{"id":"29a10496aaeee43d","fromNode":"821311eb9378e627","fromSide":"right","toNode":"8cdcbf00ae9a1116","toSide":"left"},
+		{"id":"62e68d93aefd977c","fromNode":"391a5357680df0c7","fromSide":"bottom","toNode":"c89e08c48c1f90c3","toSide":"top"},
+		{"id":"37e1408635e33a57","fromNode":"c89e08c48c1f90c3","fromSide":"bottom","toNode":"4b9e4e6dff156aae","toSide":"top"},
+		{"id":"f81cb57462dc868f","fromNode":"3cf75aa524b66524","fromSide":"bottom","toNode":"07018e05d1f30224","toSide":"top"},
+		{"id":"3ef7907f0c57ac5c","fromNode":"07018e05d1f30224","fromSide":"bottom","toNode":"94b1e39cbb2248da","toSide":"top"},
+		{"id":"7210c7d70c572e98","fromNode":"07018e05d1f30224","fromSide":"right","toNode":"df478af555df2b8b","toSide":"left"},
+		{"id":"b4ee2925cf765fda","fromNode":"d868673d01ffbe6e","fromSide":"left","toNode":"df478af555df2b8b","toSide":"right"},
+		{"id":"432b15efb20ab54c","fromNode":"df478af555df2b8b","fromSide":"bottom","toNode":"e87ef1aed84123d7","toSide":"top"},
+		{"id":"0f1d55d9e314ec4d","fromNode":"d868673d01ffbe6e","fromSide":"bottom","toNode":"f5c95fe4b1fe4416","toSide":"top"},
+		{"id":"d09b7d730b01db08","fromNode":"94b1e39cbb2248da","fromSide":"bottom","toNode":"e4d277c35d851a6d","toSide":"left"},
+		{"id":"0f2110cce9554ae4","fromNode":"f5c95fe4b1fe4416","fromSide":"bottom","toNode":"e4d277c35d851a6d","toSide":"right"},
+		{"id":"304034986db2205c","fromNode":"e4d277c35d851a6d","fromSide":"bottom","toNode":"c7969eadeba8c52a","toSide":"top"},
+		{"id":"6fd2b03e964b394a","fromNode":"93ab22b935677835","fromSide":"bottom","toNode":"df478af555df2b8b","toSide":"top"},
+		{"id":"327338a9b1c8a857","fromNode":"3cf75aa524b66524","fromSide":"bottom","toNode":"93ab22b935677835","toSide":"top"},
+		{"id":"c41425099f12c119","fromNode":"3cf75aa524b66524","fromSide":"bottom","toNode":"d868673d01ffbe6e","toSide":"top"},
+		{"id":"933189446e8d1663","fromNode":"3cf75aa524b66524","fromSide":"left","toNode":"391a5357680df0c7","toSide":"right"}
 	]
 }

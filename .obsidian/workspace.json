@@ -15,8 +15,8 @@
               "state": {
                 "file": "Sem título.canvas",
                 "viewState": {
-                  "x": 1427.375258744738,
-                  "y": 1796.432925846891,
+                  "x": -2032.8144139579285,
+                  "y": 478.5810673491844,
                   "zoom": -1.3333333333333333
                 }
               },
@@ -30,15 +30,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Farmacologia/Hemostasia.md",
+                "file": "Farmacologia/Anticoagulantes e Fibrinolíticos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hemostasia"
+              "title": "Anticoagulantes e Fibrinolíticos"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -234,12 +235,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "53eda50ff7b350a3",
+  "active": "23cda35f4521bb11",
   "lastOpenFiles": [
-    "Farmacologia/Hemostasia.md",
     "Sem título.canvas",
-    "Farmacologia/Fibrinolíticos ou Trombolíticos.md",
     "Farmacologia/Anticoagulantes e Fibrinolíticos.md",
+    "Farmacologia/Hemostasia.md",
+    "Farmacologia/Fibrinolíticos ou Trombolíticos.md",
     "Farmacologia/Antiplaquetários.md",
     "Ginecologia e Obstetrícia/Cistos Ovarianos Benígnos e Doenças Anexiais Benígnas.md",
     "Ginecologia e Obstetrícia/Câncer de Endométrio.md",
