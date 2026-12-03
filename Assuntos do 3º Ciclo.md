@@ -36,7 +36,7 @@ Ginecologia e Obstetrícia
 - [x] Infecção urinária 
 - [ ] TORCHS 
 - [x] CA Endométrio 
-- [ ] CÁ Ovário 
+- [x] CÁ Ovário 
 - [ ] Puerpério fisiológico 
 - [ ] HIV na gestação 
 - [ ] Hemorragias pós parto  
