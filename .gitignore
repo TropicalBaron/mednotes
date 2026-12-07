@@ -1,0 +1,12 @@
+# Estado local de abas e interface (evita conflitos entre PC e celular)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Logs e arquivos temporários (inclui hunspell.log)
+*.log
+.obsidian/**/logs/
+.obsidian/plugins/**/cache/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db

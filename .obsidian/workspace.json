@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cf7810f0d0dd2d08",
+        "id": "2acac5d396116c3f",
         "type": "tabs",
         "children": [
           {
-            "id": "23cda35f4521bb11",
+            "id": "b7c332e1a565dbd5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pediatria/Febre Sem Sinais de Localização.md",
+                "file": "ECG/Fibrilação Atrial (FA).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Febre Sem Sinais de Localização"
+              "title": "Fibrilação Atrial (FA)"
             }
           }
         ]
@@ -217,23 +217,30 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "23cda35f4521bb11",
+  "active": "b7c332e1a565dbd5",
   "lastOpenFiles": [
+    "Novo(a) Documento de Texto.txt",
+    "ECG/Anexos/imagem_09.png",
+    "ECG/Fibrilação Atrial (FA).md",
+    "ECG/Anexos/imagem_08.png",
+    "ECG/Anexos/imagem_07.png",
+    "ECG/Anexos/imagem_06.png",
+    "ECG/Anexos/imagem_05.png",
+    "ECG/Anexos/imagem_04.png",
+    "ECG/Anexos/imagem_03.png",
+    "ECG/Anexos/imagem_02.png",
+    "ECG/Anexos/imagem_01.png",
+    "ECG/Flutter Ventricular.md",
+    "ECG/Flutter Atrial.md",
+    "ECG/Fibrilação Ventricular (FV) e Assistolia.md",
+    "ECG/Extrassístoles Ventriculares.md",
+    "ECG/ECG do Esforço (Teste Ergométrico).md",
+    "Sem título.canvas",
+    "Pediatria/Febre Sem Sinais de Localização.md",
     "Pediatria/Anexos/Pasted image 20261206143420.png",
     "Assuntos do 3º Ciclo.md",
-    "Pediatria/Febre Sem Sinais de Localização.md",
     "Pediatria/Trombocitopenia Imune Primária (PTI).md",
-    "Pediatria/Anexos/Pasted image 20261206141722.png",
-    "Pediatria/Anexos/Pasted image 20261206141702.png",
-    "Pediatria/Anexos/Pasted image 20261206141646.png",
-    "Pediatria/Anexos/Pasted image 20261206141609.png",
-    "Pediatria/Anexos/Pasted image 20261206141547.png",
-    "Pediatria/Anexos/Pasted image 20261206141534.png",
-    "Pediatria/Anexos/Pasted image 20261206141359.png",
     "Pasted image 20261206134103.md",
-    "Pediatria/Anexos/Pasted image 20261206141135.png",
-    "Pediatria/Anexos/Pasted image 20261206140030.png",
-    "Pediatria/Anexos/Pasted image 20261206134103.png",
     "Pediatria/Puericultura 2.md",
     "Pediatria/Puericultura.md",
     "Pediatria/Infecção de Trato Urinário (ITU) em Pediatria.md",
@@ -250,14 +257,8 @@
     "Ginecologia e Obstetrícia/Infecções Congênitas.md",
     "HIV Na Gestação.canvas",
     "Ginecologia e Obstetrícia/Endometriose.md",
-    "Ginecologia e Obstetrícia/Doença Hemolítica Perinatal.md",
-    "Ginecologia e Obstetrícia/Câncer de Endométrio.md",
-    "Ginecologia e Obstetrícia/Assistência Pré-Natal.md",
     "Farmacologia/Hemostasia e Fármacos Resumidos.canvas",
     "Sem título",
-    "Farmacologia/Hemostasia.md",
-    "Farmacologia/Antiplaquetários.md",
-    "Farmacologia/Anticoagulantes e Fibrinolíticos.md",
     "Patologia/Anexos",
     "Patologia",
     "Ortopedia/Anexos",
