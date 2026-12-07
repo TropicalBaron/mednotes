@@ -1,4 +1,5 @@
 # Flutter Atrial
+
 - **Definição**: É uma taquicardia supraventricular cujo circuito macroreentrante é restrito ao átrio direito, ocorrendo geralmente na forma paroxistica ou, mais raramente, na forma persistente
 - **Epidemiologia**: Mais prevalente no sexo masculino e comunmente associado à cardiopatias ou  fibrilação atrial
 - **Quadro Clínico**: Palpitações, tontura, cansaço, dispneia, desconforto torácico. Em cardiopatas os sintomas podem gerar descompensação hemodinâmica e cardíaca.

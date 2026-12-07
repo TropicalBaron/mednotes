@@ -1,4 +1,4 @@
-# Sangramento Uteríno Anormal (SUA)
+# Sangramento Uterino Anormal (SUA)
 ## Quadro Clínico
 - *Sangramento que foge ao [[Padrões do Ciclo Menstrual e Referências em Ginecologia#Ciclo Menstrual|padrão do ciclo menstrual]]
 - *Paciente pós-exclusão de risco de gestação*

@@ -7,7 +7,8 @@
 	- *Variante Du*: Expressão fenotípica fraca mais rara que pode levar a um resultado de FRh falso negativo (Ex. Paciente FRh- mas com Du, se comporta como FRh - na prática e não faz DHPN). Vários Ginecologistas pedem, mão não é obrigatório
 -  **Etiologias de Exceção** Além do sistema ABO e Fator Rh, alguns genes podem gerar a doença hemolítica fetal, mas isso é raro e não é rastreado de rotina, alguns dos antígenos produzidos por eles são: Lewis, Kell, Duffy , Kidd, X, P, M, N e S (antígenos infrequentes/irregulares). Normalmente estão associadas à *transfusão sanguínea incompatível*, sempre desconfiar se feto com hemólise, mesmo com mãe Rh - e feto Rh-
 - **Hemorragia Materno-Fetal** Momento em que se misturam o sangue da mãe e do feto, gerando a senssibilização (aloimunização)
-	- *Fatores Pré-disponentes*: Momento do Parto, Abortamento espontâneo ou provocado, mola hidatiforme, gestação ectópica, DPP e Inserção Visicosa de Placenta (IVP), morte fetal intra-útero, amniocentese, Biópsia de vilosidades coriônicas, cordocentese, transfusão sanguínea intra-uterína, trauma abdominal.
+	- *Fatores Pré-disponentes*: Momento do Parto, Abortamento espontâneo ou provocado, mola hidatiforme, gestação ectópica, DPP e Inserção Visicosa de Placenta (IVP), morte fetal intra-útero, amniocentese, Biópsia de vilosidades coriônicas, cordocentese, transfusão sanguínea intra-uterína, trauma abdominal
+
 >[!alert] Dica para Fatores Pré-disponentes de Hemorragia Materno-Fetal
 > Pense, algo ocorreu que possa ter exposto mãe Rh - e feto Rh+ a uma mistura de sangue
 

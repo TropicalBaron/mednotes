@@ -2,12 +2,20 @@
 - [[Padrões do Ciclo Menstrual e Referências em Ginecologia]]
 - [[Consulta Ginecológica]]
 - [[Planejamento Familiar]]
-- [[Vulvovaginites e Cervicítes]]
+## Doenças Infeciosas
+- [[Vulvovaginites e Cervicites]]
 - [[Doença Inflamatória Pélvica (DIP)]]
-- [[Sangramento Uteríno Anormal (SUA)]]
-- [[Endometriose]]
+- [[Sangramento Uterino Anormal (SUA)]]
 - [[Infecções de Trato Urinário (ITU)]]
+## Endometriose
+- [[Endometriose]]
+## Tumores do Trato Genital Feminino
+- [[HPV Câncer de Colo de Útero]]
+- [[Câncer de Endométrio]]
+- [[Câncer de Ovário e Lesões Benignas]]
 - 
+
+
 # Obstetrícia
 - [[Assistência Pré-Natal]]
 - [[Distúrbios Hipertensívos na Gestação]]

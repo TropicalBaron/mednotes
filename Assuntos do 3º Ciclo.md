@@ -4,7 +4,7 @@ Pediatria
 - [x] Hipertensão
 - [x] Glomerulonefrite na Ped 
 - [x] Reumatologia na Ped 
-- [ ] PTI
+- [x] PTI
 - [ ] Doenças exantemáticas  
 - [ ] Febre sem sinais
 Farmacologia 
