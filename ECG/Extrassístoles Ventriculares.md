@@ -24,7 +24,7 @@
 	- *Bigeminismo Ventricular*: Relação 1 Complexo QRS Prematuro (Extrassístole) : 1 Complexo QRS Sinutal 
 	- *Trigeminismo Ventricular*: Relação 2-3 Complexos QRS Prematuros (Extrassístole) : 1 Complexo QRS Sinusal
 		- *Se 2 Extrassístoles : 1 QRS Sinusal*: Diz-se **EV Pareada**
-		- *Se 2 Extrassístoles : 1 QRS Sinusal*: Diz-se **EV Triplo**
+		- *Se 3 Extrassístoles : 1 QRS Sinusal*: Diz-se **EV Triplo**
 
 | **Padrões de EV Monomórficos** | **Traçado no ECG**                        | **Descrição**                                                                                                   |
 | ------------------------------ | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
