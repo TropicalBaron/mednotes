@@ -5,7 +5,9 @@
 2. **Hemostasia Secundária**: Corresponde à próxima fase da hemostasia e trata da conversão da fibrina formada na hemostasia primária em fibrinogênio, mediada pelos fatores de coagulação produzidos pelo fígado. A conversão de fibrina em fibrinogênio dá ao coágulo uma maior estabilidade
 3. **Fibrinólise**: Processo de reparo do tecido e degradação da fibrina
 - **Coágulo**: Plaquetas Ativadas + Fibrina
+## Esquema Resumido da Hemostasia e seus Fármacos
 
+![[Hemostasia e Fármacos Resumidos.canvas|589]]
 ## Hemostasia Primária
 
 ### 1. Lesão Vascular -> Vasoconstrição + Agregação Plaquetária

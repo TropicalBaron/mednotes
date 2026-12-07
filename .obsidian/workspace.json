@@ -8,38 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c53c02db93b4825a",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Sem título.canvas",
-                "viewState": {
-                  "x": -2032.8144139579285,
-                  "y": 478.5810673491844,
-                  "zoom": -1.3333333333333333
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Sem título"
-            }
-          },
-          {
             "id": "23cda35f4521bb11",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Farmacologia/Anticoagulantes e Fibrinolíticos.md",
+                "file": "Pediatria/Febre Sem Sinais de Localização.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Anticoagulantes e Fibrinolíticos"
+              "title": "Febre Sem Sinais de Localização"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -237,42 +219,45 @@
   },
   "active": "23cda35f4521bb11",
   "lastOpenFiles": [
-    "Sem título.canvas",
-    "Farmacologia/Anticoagulantes e Fibrinolíticos.md",
-    "Farmacologia/Hemostasia.md",
-    "Farmacologia/Fibrinolíticos ou Trombolíticos.md",
-    "Farmacologia/Antiplaquetários.md",
-    "Ginecologia e Obstetrícia/Cistos Ovarianos Benígnos e Doenças Anexiais Benígnas.md",
-    "Ginecologia e Obstetrícia/Câncer de Endométrio.md",
+    "Pediatria/Anexos/Pasted image 20261206143420.png",
     "Assuntos do 3º Ciclo.md",
-    "Ginecologia e Obstetrícia/Patologias Ovarianas Malignas.md",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261203101336.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261203101142.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261203005607.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261203005457.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261203003644.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261203002811.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202123410.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202122805.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202122753.png",
-    "Ginecologia e Obstetrícia/Anexos/Pasted image 20261202114909.png",
-    "Ginecologia e Obstetrícia/Endometriose.md",
-    "Ginecologia e Obstetrícia/HPV Câncer de Colo de Útero.md",
-    "Ortopedia/Manejo de Fraturas Expostas.md",
+    "Pediatria/Febre Sem Sinais de Localização.md",
+    "Pediatria/Trombocitopenia Imune Primária (PTI).md",
+    "Pediatria/Anexos/Pasted image 20261206141722.png",
+    "Pediatria/Anexos/Pasted image 20261206141702.png",
+    "Pediatria/Anexos/Pasted image 20261206141646.png",
+    "Pediatria/Anexos/Pasted image 20261206141609.png",
+    "Pediatria/Anexos/Pasted image 20261206141547.png",
+    "Pediatria/Anexos/Pasted image 20261206141534.png",
+    "Pediatria/Anexos/Pasted image 20261206141359.png",
+    "Pasted image 20261206134103.md",
+    "Pediatria/Anexos/Pasted image 20261206141135.png",
+    "Pediatria/Anexos/Pasted image 20261206140030.png",
+    "Pediatria/Anexos/Pasted image 20261206134103.png",
+    "Pediatria/Puericultura 2.md",
+    "Pediatria/Puericultura.md",
     "Pediatria/Infecção de Trato Urinário (ITU) em Pediatria.md",
-    "Patologia/Patologia do Sistema Genital Feminino e Gestacional.md",
-    "Ginecologia e Obstetrícia/Colposcopia.md",
-    "ECG/Marcapasso.md",
-    "ECG/ECG do Esforço (Teste Ergométrico).md",
-    "Ortopedia/Luxações.md",
-    "Ortopedia/Fraturas Pélvicas.md",
-    "Ortopedia/Guia de Incidências Radiográficas Básicas.md",
-    "Ortopedia/Introdução Sobre o Trauma.md",
-    "Ortopedia/Exames de Imagem em Ortopedia.md",
-    "Patologia/Patologia das Glomerulopatias.md",
+    "Pediatria/Index.md",
+    "Pediatria/HAS em Pediatria.md",
     "Pediatria/Glomerulopatias em Pediatria.md",
-    "Pediatria/Púrpura de Henoch-Schonlein (Vasculite por IgA).md",
     "Pediatria/Febre Reumática em Pediatria.md",
+    "Pediatria/Púrpura de Henoch-Schonlein (Vasculite por IgA).md",
+    "Ginecologia e Obstetrícia/Index.md",
+    "Ginecologia e Obstetrícia/Câncer de Ovário e Lesões Benignas.md",
+    "Ginecologia e Obstetrícia/Sangramento Uterino Anormal (SUA).md",
+    "Ginecologia e Obstetrícia/Vulvovaginites e Cervicites.md",
+    "Ginecologia e Obstetrícia/Lesões Ovarianas e Anexiais Benignas.md",
+    "Ginecologia e Obstetrícia/Infecções Congênitas.md",
+    "HIV Na Gestação.canvas",
+    "Ginecologia e Obstetrícia/Endometriose.md",
+    "Ginecologia e Obstetrícia/Doença Hemolítica Perinatal.md",
+    "Ginecologia e Obstetrícia/Câncer de Endométrio.md",
+    "Ginecologia e Obstetrícia/Assistência Pré-Natal.md",
+    "Farmacologia/Hemostasia e Fármacos Resumidos.canvas",
+    "Sem título",
+    "Farmacologia/Hemostasia.md",
+    "Farmacologia/Antiplaquetários.md",
+    "Farmacologia/Anticoagulantes e Fibrinolíticos.md",
     "Patologia/Anexos",
     "Patologia",
     "Ortopedia/Anexos",
@@ -281,7 +266,6 @@
     "Farmacologia",
     "Penumologia/Anexos",
     "Penumologia",
-    "ECG/Anexos",
-    "Endocrinologia"
+    "ECG/Anexos"
   ]
 }

@@ -38,9 +38,10 @@
 
 ## Exames Complementares
 
-| **Exames Complementares Úteis na Vasculopatia por IgA**                                                                                                                                                                                   |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![[Pasted image 20261116151429.png\|515                                                                                                                                                                                                    Não existe exame laboratorial isolado capaz de confirmar ou excluir a Vasculite por IgA. Os exames têm 3 objetivos principais: avaliar diagnósticos diferenciais, identificar acometimento sistêmico e investigar comprometimento renal  A.  |
+| **Exames Complementares Úteis na Vasculopatia por IgA**                                                                                                                                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Pasted image 20261116151429.png\|515]]                                                                                                                                                                                                   |
+| Não existe exame laboratorial isolado capaz de confirmar ou excluir a Vasculite por IgA. Os exames têm 3 objetivos principais: avaliar diagnósticos diferenciais, identificar acometimento sistêmico e investigar comprometimento renal  A. |
 > [!error] Histopatológico (Bíopsia Cutânea)
 > - **Indicações**
 > 	- *Lesões*: Bolhosas, Necróticas, Distribuição atípica
